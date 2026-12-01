@@ -443,3 +443,69 @@ body {
 h1 {
     color: #e10600;
 }
+
+/* Contenedor para poner las dos cards una al lado de la otra */
+.contenedor-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+/* Diseño de cada card */
+.card {
+    background-color: #1c1c1c;
+    color: #ffffff;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 25px 35px;
+    width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por la card */
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(225, 6, 0, 0.35);
+}
+
+.card h3 {
+    text-align: center;
+    border-bottom: 2px solid #e10600;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.card ol {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/* Efecto de agrandado y sombra en cada elemento de la lista */
+.card li {
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card li:hover {
+    transform: scale(1.08);
+    background-color: #2b2b2b;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+}
+
+/* Destacar al equipo/piloto con más campeonatos (#1) */
+.card li.lider {
+    color: #ff4d4d;
+    font-size: 1.08em;
+    background-color: rgba(225, 6, 0, 0.12);
+    box-shadow: 0 2px 8px rgba(225, 6, 0, 0.3);
+}
+
+.card li.lider:hover {
+    transform: scale(1.12);
+    background-color: rgba(225, 6, 0, 0.25);
+    box-shadow: 0 6px 15px rgba(225, 6, 0, 0.6);
+}
